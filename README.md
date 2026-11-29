@@ -55,6 +55,7 @@ Curious to know how big companies are operating their kafka fleet in production?
 1. [Lyft](#lyft)
 1. [MarketAxess](#marketaxess)
 1. [Michelin](#Michelin)
+1. [Miro](#Miro)
 1. [Mobile Premier League](#mobile-premier-league)
 1. [Monzo](#Monzo)
 1. [Morgan Stanley](#morgan-stanley)
@@ -346,6 +347,10 @@ Curious to know how big companies are operating their kafka fleet in production?
 - [Moving from orchestration to choregraphy - Part 2](https://blogit.michelin.io/moving-from-orchestration-to-choregraphy-part-2/) - `2021` - :books:
 - [Moving from orchestration to choregraphy - Part 1](https://blogit.michelin.io/choregraphy-or-orchestration-thats-the-question/) - `2021` - :books:
 - [“The metamorphose” of our Information System by Implementing a distributed event streaming platform](https://blogit.michelin.io/the-metamorphose-of-our-information-system-by-implementing-a-distributed-event-streaming-platform/) - `2021` - :books:
+
+## Miro
+
+- [From 42% to 2.5% CPU: How We Optimized Our Kafka Cluster and Cut Its Cost by 83%](https://miro.com/articles/engineering/how-we-optimized-our-kafka-cluster/) - `2026` - :books:
 
 ## Mobile Premier League
 
