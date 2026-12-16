@@ -329,6 +329,7 @@ Curious to know how big companies are operating their kafka fleet in production?
 
 ## Michelin
 
+- [When Disaster Recovery Meets Event Streaming: Lessons Learned from Our First Kafka Business Continuity Exercise](https://blogit.michelin.io/simulating-an-kafka-cloud-drp/) - `2026` - :books:
 - [Dead Letter Queue in Kafka Streams (KIP-1034)](https://blogit.michelin.io/dead-letter-queue-in-kafka-streams-kip-1034/) - `2026` - :books:
 - [Kafka Consumption, Made Simple and Safe](https://blogit.michelin.io/kafka-consumption-made-simple-and-safe/) - `2026` - :books:
 - [Kafka Connectors migration feat. Kestra](https://blogit.michelin.io/kafka-connectors-migration-feat-kestra/) - `2025` - :books:
