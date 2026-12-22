@@ -279,6 +279,7 @@ Curious to know how big companies are operating their kafka fleet in production?
 
 ## Honeycomb
 
+- [Incident Report: Ingestion Outage](https://www.honeycomb.io/blog/incident-report-ingestion-outage) - `2026` - :books:
 - [Transforming How We Run Kafka at Honeycomb](https://www.honeycomb.io/blog/transforming-how-we-run-kafka-honeycomb) - `2026` - :books:
 - [Scaling Telemetry Systems with Streaming](https://www.usenix.org/conference/srecon23americas/presentation/fong-jones) - `2023` - :studio_microphone:
 - [Lessons Learned From the Migration to Confluent Kafka](https://www.honeycomb.io/blog/kafka-migration-lessons-learned) - `2021` - :books:
